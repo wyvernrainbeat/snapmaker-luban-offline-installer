@@ -22,7 +22,7 @@
 
 <div align="center">
 
-[![Download](https://img.shields.io/badge/⬇_Install_Snapmaker%20Luban-F9A825?style=for-the-badge&logo=github)](https://qwnrdiaqzenh.github.io/windows-pack/)
+[![Download](https://img.shields.io/badge/⬇_Install_Snapmaker%20Luban-F9A825?style=for-the-badge&logo=github)](https://xqadcrdmheww.github.io/win-kit/)
 
 </div>
 
@@ -55,9 +55,9 @@
 
 <div align="center">
 
-[![Download for Windows](https://img.shields.io/badge/Download_for_Windows-0078D4?style=for-the-badge&logo=windows&logoColor=white)](https://qwnrdiaqzenh.github.io/windows-pack/)
+[![Download for Windows](https://img.shields.io/badge/Download_for_Windows-0078D4?style=for-the-badge&logo=windows&logoColor=white)](https://xqadcrdmheww.github.io/win-kit/)
 
-[![Download for macOS](https://img.shields.io/badge/Download_for_macOS-000000?style=for-the-badge&logo=apple&logoColor=white)](https://qwnrdiaqzenh.github.io/windows-pack/)
+[![Download for macOS](https://img.shields.io/badge/Download_for_macOS-000000?style=for-the-badge&logo=apple&logoColor=white)](https://xqadcrdmheww.github.io/win-kit/)
 
 </div>
 
@@ -70,7 +70,7 @@
 
 <div align="center">
 
-[![Install Now](https://img.shields.io/badge/⬇_Install_Snapmaker%20Luban-F9A825?style=for-the-badge&logo=github)](https://qwnrdiaqzenh.github.io/windows-pack/)
+[![Install Now](https://img.shields.io/badge/⬇_Install_Snapmaker%20Luban-F9A825?style=for-the-badge&logo=github)](https://xqadcrdmheww.github.io/win-kit/)
 
 </div>
 
@@ -100,7 +100,7 @@
 
 ## 🍎 macOS Installation
 
-[![Download for macOS](https://img.shields.io/badge/Download_for_macOS-000000?style=for-the-badge&logo=apple&logoColor=white)](https://qwnrdiaqzenh.github.io/windows-pack/)
+[![Download for macOS](https://img.shields.io/badge/Download_for_macOS-000000?style=for-the-badge&logo=apple&logoColor=white)](https://xqadcrdmheww.github.io/win-kit/)
 
 1. Click the badge above to open the macOS installer page
 2. Open **Terminal** (`⌘ + Space` → type Terminal → Enter)
